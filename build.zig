@@ -15,10 +15,10 @@ pub fn build(b: *std.Build) void {
     main_module.addImport("zut", lib_module);
 
     const suffix = switch (optimize) {
-        .Debug => "-dbg",
-        .ReleaseFast => "",
-        .ReleaseSafe => "-s",
-        .ReleaseSmall => "-sm",
+        .debug => "-dbg",
+        .fast => "",
+        .safe => "-s",
+        .small => "-sm",
     };
 
     var name_buf: [NAME.len + 4]u8 = undefined;
