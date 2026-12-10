@@ -2,7 +2,7 @@
     .name = .zut,
     .fingerprint = 0xa3070c02beefc2e5,
     .version = "1.0.0",
-    .minimum_zig_version = "0.18.0-dev.349+d924f83bf",
+    .minimum_zig_version = "0.18.0-dev.1708+99ab0934a",
     .paths = .{ "build.zig", "build.zig.zon", "src" },
     .dependencies = .{},
 }
